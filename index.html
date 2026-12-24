@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>La Magia del Disfraz: arriendo y venta de disfraces en Ñuñoa</title>
+<meta name="description" content="Disfraces para adultos y niños en arriendo y venta, con confección propia. Elige los tuyos, arma tu perchero y consulta por WhatsApp. Hamburgo 889, Ñuñoa.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0a7c84">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:title" content="La Magia del Disfraz">
+<meta property="og:description" content="Arriendo y venta de disfraces en Ñuñoa. Elige, arma tu perchero y consulta por WhatsApp.">
+<meta property="og:image" content="https://impulsestudiocl.github.io/magia-del-disfraz/img/compartir.jpg">
+<meta property="og:url" content="https://impulsestudiocl.github.io/magia-del-disfraz/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icono.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="img/faraon.webp" as="image">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="saltar" href="#disfraces">Ir a los disfraces</a>
+<p class="propuesta">Propuesta de rediseño de <a href="https://impulsestudio.cl">Impulse Studio</a>. No es el sitio oficial.</p>
+
+<header class="barra">
+  <a class="marca" href="#inicio">
+    <svg viewBox="0 0 44 40" aria-hidden="true"><path d="M31.5 3.5 21 17" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round"/><path d="m35 1 1.2 2.8L39 5l-2.8 1.2L35 9l-1.2-2.8L31 5l2.8-1.2z" fill="currentColor"/><path d="M9 17h24l-2.4 17.2c-.2 1.7-4.6 2.8-9.6 2.8s-9.4-1.1-9.6-2.8z" fill="currentColor"/><ellipse cx="21" cy="17" rx="18" ry="4.4" fill="currentColor"/><ellipse cx="21" cy="16.6" rx="10.5" ry="2.2" fill="var(--fondo,#fff)"/></svg>
+    <span>La Magia del&nbsp;Disfraz</span>
+  </a>
+  <nav aria-label="Principal">
+    <a href="#disfraces">Disfraces</a>
+    <a href="#grupos">Colegios y empresas</a>
+    <a href="#tienda">La tienda</a>
+  </nav>
+  <button class="boton-perchero" type="button" data-perchero>Mi perchero <b data-cuenta>0</b></button>
+</header>
+
+<main>
+<section class="escena" id="inicio" aria-roledescription="vitrina" aria-label="Disfraz destacado">
+  <div class="tablado">
+    <svg class="nombre" aria-hidden="true"></svg>
+    <div class="percha"><img class="traje" src="img/faraon.webp" width="434" height="1080" alt="" fetchpriority="high"></div>
+    <div class="dicho">
+      <h1>Disfraces en arriendo y venta, hechos en nuestro taller</h1>
+      <p>Para adultos y niños, en Ñuñoa. Más de 25 años vistiendo colegios, empresas y fiestas.</p>
+      <a class="boton" href="#disfraces">Ver los 24 disfraces</a>
+    </div>
+    <div class="ficha" aria-live="polite">
+      <p class="ficha-para"></p>
+      <p class="ficha-nombre"></p>
+      <p class="ficha-detalle"></p>
+      <button class="boton claro" type="button" data-agregar>Agregar a mi perchero</button>
+    </div>
+  </div>
+  <div class="riel">
+    <button class="paso" type="button" data-paso="-1" aria-label="Disfraz anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+    <ul></ul>
+    <button class="paso" type="button" data-paso="1" aria-label="Disfraz siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+  </div>
+</section>
+
+<section class="catalogo" id="disfraces" aria-labelledby="t-disfraces">
+  <div class="cabeza">
+    <h2 id="t-disfraces">¿Quién vas a ser?</h2>
+    <p>Estos son algunos. En la tienda hay muchos más modelos y tallas, y también confeccionamos a pedido.</p>
+    <div class="filtros" role="group" aria-label="Filtrar disfraces"></div>
+  </div>
+  <div class="cuadros"></div>
+</section>
+
+<section class="grupos" id="grupos" aria-labelledby="t-grupos">
+  <div class="elenco" aria-hidden="true"></div>
+  <div class="grupos-texto">
+    <h2 id="t-grupos">Vestimos cursos y equipos completos</h2>
+    <p>Colegios, jardines infantiles y empresas. Confeccionamos por encargo y vendemos por mayor y menor a todo Chile.</p>
+    <form class="cotizar" novalidate>
+      <fieldset>
+        <legend>¿Para quién es?</legend>
+        <label><input type="radio" name="tipo" value="un colegio" checked><span>Colegio</span></label>
+        <label><input type="radio" name="tipo" value="un jardín infantil"><span>Jardín</span></label>
+        <label><input type="radio" name="tipo" value="una empresa"><span>Empresa</span></label>
+        <label><input type="radio" name="tipo" value="un grupo"><span>Otro grupo</span></label>
+      </fieldset>
+      <label class="campo">¿Cuántas personas?<input type="number" name="personas" min="2" max="2000" inputmode="numeric" placeholder="30" required></label>
+      <label class="campo">Fecha del evento<input type="date" name="fecha"></label>
+      <label class="campo ancho">Tema o personajes<input type="text" name="tema" maxlength="140" placeholder="Los animales de la granja" required></label>
+      <p class="aviso" role="alert" hidden></p>
+      <button class="boton" type="submit">Pedir cotización por WhatsApp</button>
+    </form>
+  </div>
+</section>
+
+<section class="pasos" aria-labelledby="t-pasos">
+  <h2 id="t-pasos">Cómo arrendar</h2>
+  <ol>
+    <li><h3>Elige acá</h3><p>Agrega los disfraces que te gusten a tu perchero.</p></li>
+    <li><h3>Consulta por WhatsApp</h3><p>Te confirman tallas, valor y condiciones de arriendo para tu fecha.</p></li>
+    <li><h3>Pruébatelo en la tienda</h3><p>En Hamburgo 889 hay probadores amplios y más modelos para comparar.</p></li>
+  </ol>
+</section>
+
+<section class="tienda" id="tienda" aria-labelledby="t-tienda">
+  <div class="tienda-datos">
+    <h2 id="t-tienda">Hamburgo 889, Ñuñoa</h2>
+    <p class="estado" data-estado></p>
+    <dl>
+      <div><dt>Horario</dt><dd>Lunes a viernes, 9:00 a 12:30 y 14:30 a 18:30</dd></div>
+      <div><dt>WhatsApp y teléfono</dt><dd><a href="tel:+56992076380">+56 9 9207 6380</a></dd></div>
+      <div><dt>Correo</dt><dd><a href="mailto:contacto@lamagiadeldisfraz.cl">contacto@lamagiadeldisfraz.cl</a></dd></div>
+      <div><dt>En Google</dt><dd>4,3 de 5 en 45 reseñas. Destacan la variedad, los precios y la atención.</dd></div>
+    </dl>
+    <div class="acciones">
+      <a class="boton" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hamburgo+889+%C3%91u%C3%B1oa+Santiago" target="_blank" rel="noopener">Cómo llegar</a>
+      <a class="boton linea" href="https://wa.me/56992076380" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+    </div>
+  </div>
+  <img class="tienda-foto" src="img/tienda.webp" width="1200" height="1500" loading="lazy" alt="Percheros llenos de disfraces de colores dentro de la tienda">
+</section>
+</main>
+
+<footer class="pie">
+  <p>La Magia del Disfraz. Hamburgo 889, Ñuñoa, Santiago.</p>
+  <p><a href="https://www.facebook.com/lamagiadeldisfrazchile" target="_blank" rel="noopener">Facebook</a></p>
+  <p>Propuesta de diseño de <a href="https://impulsestudio.cl">Impulse Studio</a> con fotos y datos de lamagiadeldisfraz.cl y Google Maps (diciembre de 2026).</p>
+</footer>
+
+<div class="barra-movil">
+  <a href="#disfraces">Disfraces</a>
+  <button type="button" data-perchero>Mi perchero <b data-cuenta>0</b></button>
+</div>
+
+<dialog class="perchero" aria-labelledby="t-perchero">
+  <div class="perchero-cabeza"><h2 id="t-perchero">Mi perchero</h2><button type="button" class="cerrar" data-cerrar aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg></button></div>
+  <ul class="perchero-lista"></ul>
+  <p class="perchero-vacio">Todavía no hay nada colgado. Agrega los disfraces que te gusten y manda la lista completa en un solo mensaje.</p>
+  <form class="perchero-form" novalidate>
+    <label class="campo">Fecha del evento<input type="date" name="fecha"></label>
+    <label class="campo">Tu nombre<input type="text" name="nombre" autocomplete="given-name" maxlength="60"></label>
+    <button class="boton" type="submit">Consultar por WhatsApp</button>
+  </form>
+</dialog>
+<p class="toast" role="status" hidden></p>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
