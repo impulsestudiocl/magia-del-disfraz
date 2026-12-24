@@ -170,7 +170,7 @@ ul,ol{list-style:none;padding:0}
 .tienda dl div{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:4px 18px}
 .tienda dt{font-weight:700}
 .tienda dd{margin:0}
-.tienda dd a{display:inline-block;padding:2px 0}
+.tienda dd a{display:inline-block;padding:10px 0;margin:-7px 0}
 .acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 .tienda-foto{width:100%;height:100%;object-fit:cover;min-height:560px}
 
@@ -261,5 +261,3 @@ ul,ol{list-style:none;padding:0}
 @media (max-width:420px){.propuesta{font-size:min(3.2vw,.8125rem);padding-inline:6px}.cotizar{grid-template-columns:minmax(0,1fr)}.cotizar .boton,.acciones .boton{width:100%}}
 @media (max-height:760px) and (min-width:901px){.dicho p{display:none}.dicho .boton{margin-top:16px}.riel li button{height:104px}.riel li img{height:78px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition-duration:.01ms!important}}
-
-dd a{display:inline-block;padding:10px 0}
